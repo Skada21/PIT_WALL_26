@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold skewed Pitwall P emblem + speed stripes inside 66dp safe zone -->
+    <path
+        android:fillColor="#E4232E"
+        android:pathData="M34,30 L68,30 C76,30 81,35 79,43 L77,52 C75,60 68,64 60,64 L44,64 L41,78 L30,78 L34,30 Z M47,40 L45,54 L59,54 C63,54 66,52 67,48 L67.5,45 C68,42 66,40 62,40 L47,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,68 L78,68 L76,75 L51,75 Z" />
+</vector>

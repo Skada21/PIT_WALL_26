@@ -1,0 +1,6 @@
+{
+  "name": "PITWALL 26",
+  "description": "Juego mánager de Fórmula 1 temporada 2026",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#11151d" />
+  <title>PITWALL 26 | Motorsport Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="splashScreen" class="splash-screen" role="dialog" aria-label="PITWALL 26">
+    <div class="splash-carbon" aria-hidden="true"></div>
+    <div class="splash-telemetry" aria-hidden="true"></div>
+    <div class="splash-center">
+      <div class="splash-logo-wrap">
+        <svg class="splash-logo-svg" viewBox="0 0 120 120" width="112" height="112" aria-hidden="true">
+          <g transform="translate(60 60) skewX(-12) translate(-60 -60)">
+            <rect x="16" y="16" width="88" height="88" fill="none" stroke="#E10600" stroke-width="8" stroke-linejoin="miter" />
+            <path d="M44 86 L44 34 L67 34 C79 34 86 41 86 52 C86 63 79 70 67 70 L56 70 L56 86 Z M56 45 L56 59 L66 59 C71 59 74 56 74 52 C74 48 71 45 66 45 Z" fill="#E10600" />
+          </g>
+        </svg>
+      </div>
+      <div class="splash-brand-title">PITWALL <span>26</span></div>
+      <div class="splash-progress-track" aria-hidden="true">
+        <div class="splash-progress-fill"></div>
+      </div>
+    </div>
+    <footer class="splash-footer">TORRES GAMES</footer>
+  </div>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">P</span>
+        <div>
+          <strong>PITWALL <em>26</em></strong>
+          <small>RACE AS ONE</small>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="status-dot"></span>
+        <span id="weather">22°C · SECO</span>
+        <span class="round-pill" id="roundLabel">R 01 / 23</span>
+        <button type="button" class="topbar-icon-btn" id="openSettingsBtn" title="Configuración" aria-label="Configuración">⚙</button>
+        <button type="button" class="topbar-menu-btn" id="backToMenuBtn" style="display:none">⌂ Menú</button>
+      </div>
+    </header>
+    <main id="app"></main>
+    <div id="raceModalRoot"></div>
+    <div id="tutorialRoot"></div>
+    <div id="circuitPreviewRoot"></div>
+    <div id="driverProfileRoot"></div>
+    <div id="teamProfileRoot"></div>
+    <div id="preEditorModalRoot"></div>
+    <div id="trophyRoomRoot"></div>
+    <div id="quickGuideRoot"></div>
+    <nav class="bottom-nav" id="bottomNav" aria-label="Navegación principal">
+      <button class="nav-item active" data-view="home"><span>⌂</span><small>HOME</small></button>
+      <button class="nav-item" data-view="season"><span>◫</span><small>SEASON</small></button>
+      <button class="nav-item" data-view="stats"><span>↗</span><small>STATS</small></button>
+      <button class="nav-item" data-view="team"><span>◈</span><small>TEAM</small></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="f1_history_sfx.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

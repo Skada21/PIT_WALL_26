@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#11151d" />
+  <title>PITWALL 26 | F1 Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .championship-table .table-row{grid-template-columns:34px 42px 32px minmax(130px,1fr) 76px 62px;gap:8px}
+    .championship-car{width:130px;height:62px;object-fit:contain;display:block;transform:scale(1.18)}
+    .championship-table .table-row{min-height:72px}
+    .calendar-card{position:relative;padding-right:48px}
+    .country-flag{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;font-size:20px;line-height:1;text-align:center}
+    
+    .calendar-flag{position:absolute;right:14px;top:50%;transform:translateY(-50%);font:24px/1 "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;letter-spacing:0;text-rendering:optimizeLegibility}
+    @media(max-width:680px){.championship-table .table-row{grid-template-columns:25px 30px 24px minmax(95px,1fr) 66px 43px;padding-left:6px;padding-right:6px;min-height:62px;gap:5px}.championship-car{width:66px;height:40px;transform:scale(1.05)}.country-flag{font-size:17px}}
+    .team-choice-car{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:148px}.team-select-car{width:132px;height:64px;object-fit:contain;mix-blend-mode:multiply}.profile-label{display:block;color:#aeb3bb;font-size:10px;font-weight:700;margin:12px 0 5px}.profile-input{width:100%;min-height:42px;padding:9px 11px;background:#171c23;color:#fff;border:1px solid #48515d;border-radius:3px;font:500 14px 'DM Sans',sans-serif}.pilot-name-fields{display:grid;grid-template-columns:86px 1fr;gap:10px;margin-top:10px}.pilot-name-fields label span{display:block;color:#aeb3bb;font-size:10px;font-weight:700;margin-bottom:5px}.pilot-name-preview{margin:11px 0;padding:10px;background:#171c23;color:#fff;font:700 20px 'Barlow Condensed',sans-serif;border-left:3px solid var(--red)}
+    .pit-image-wrap{position:relative;width:min(100%,360px);aspect-ratio:450/1125;margin:16px auto 10px;background:#fff;border-radius:4px;overflow:hidden}.pit-top-car{width:100%;height:100%;object-fit:contain;display:block}.pit-wheel-hit{position:absolute;width:48px;height:48px;transform:translate(-50%,-50%);border:2px solid #76808c;border-radius:50%;background:#111820aa;color:#d7dce1;font:700 14px 'DM Sans',sans-serif;cursor:pointer;display:grid;place-items:center}.pit-wheel-hit.active{border:4px solid #38c88b;background:#38c88b66;color:#fff;box-shadow:0 0 18px #38c88bcc;animation:pitPulse .9s ease-in-out infinite alternate}.pit-wheel-hit.completed{border-color:#38c88b;background:#38c88b;color:#10151c}.pit-sequence{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.pit-step{padding:8px 3px;border-radius:3px;background:#29313b;color:#aeb3bb;text-align:center;font-size:9px;font-weight:700}.pit-step.active,.pit-step.completed{background:#38c88b;color:#11151d}@keyframes pitPulse{from{box-shadow:0 0 7px #38c88b88}to{box-shadow:0 0 20px #38c88b}}
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">P</span><div><strong>PITWALL <em>26</em></strong><small>RACE AS ONE</small></div></div>
+      <div class="header-meta"><span class="status-dot"></span><span id="weather">32°C · SECO</span><span class="round-pill" id="roundLabel">R 01 / 24</span></div>
+    </header>
+    <main id="app"></main>
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <button class="nav-item active" data-view="home"><span>⌂</span><small>HOME</small></button>
+      <button class="nav-item" data-view="season"><span>◫</span><small>SEASON</small></button>
+      <button class="nav-item" data-view="stats"><span>↗</span><small>STATS</small></button>
+      <button class="nav-item" data-view="team"><span>◈</span><small>TEAM</small></button>
+    </nav>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+  <script>setTimeout(function(){if(typeof installLiveRaceOverride==='function')installLiveRaceOverride();},0);</script>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Velocity Challenge - 24 Circuitos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+</body>
+</html>
